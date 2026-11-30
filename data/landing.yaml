@@ -1,0 +1,7 @@
+heroSection:
+  enable: true
+  titleLogo:
+    path: "images"
+    filename: "life-in-toon-logo-white-transparent.png"
+    alt: "Life in TOON Logo"
+    height: 80px
